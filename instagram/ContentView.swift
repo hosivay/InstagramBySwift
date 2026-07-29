@@ -34,16 +34,16 @@ struct InstagramCloneView: View {
                 }
                 .navigationBarTitleDisplayMode(.inline)
                 .toolbar {
-                    ToolbarItem(placement: .navigationBarLeading) {
+                    ToolbarItem(placement: .principal) {
                         Text("Instagram")
-                            .font(.largeTitle).fontWidth(.condensed)
+                            .font(.system(size: 30, weight: .regular))
+                            .fontWidth(.condensed)
                     }
-                    ToolbarItem(placement: .navigationBarTrailing) {
+
+                    ToolbarItem(placement: .topBarTrailing) {
                         HStack(spacing: 25) {
                             Image(systemName: "heart")
-                                .font(.title2)
                             Image(systemName: "paperplane")
-                                .font(.title2)
                         }
                     }
                 }
@@ -142,6 +142,8 @@ struct PostView: View {
                 Image(systemName: "paperplane")
                     .font(.title2)
                 Spacer()
+                Image(systemName: "save")
+                    .font(.title2)
             }
             .padding(.horizontal)
             .padding(.top, 8)
